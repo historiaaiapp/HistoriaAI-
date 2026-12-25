@@ -1,0 +1,11 @@
+{
+  "name": "HistoriaAI",
+  "short_name": "HistoriaAI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8e6",
+  "theme_color": "#7c3aed",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
