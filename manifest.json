@@ -1,5 +1,4 @@
-{
-  "name": "HistoriaAI",
+name": "HistoriaAI",
   "short_name": "HistoriaAI",
   "start_url": "./",
   "display": "standalone",
